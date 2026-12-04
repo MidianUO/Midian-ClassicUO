@@ -9,8 +9,8 @@
 # Uso: powershell -ExecutionPolicy Bypass -File pubblica-aggiornamento.ps1 [-Prova <cartella>]
 param(
 	[string]$Client = "C:\Users\paolo\OneDrive\Desktop\Midian-ClientUo",
-	[string]$Launcher = "C:\Midian All\Midian-ClassicUO\midian-launcher",
-	[string]$Sito = "C:\Midian All\Midian-Website",
+	[string]$Launcher = "C:\Midian All\5 Sviluppo\Midian-ClassicUO\midian-launcher",
+	[string]$Sito = "C:\Midian All\5 Sviluppo\Midian-Website",
 	[string]$Repo = "MidianUO/Midian-Website",
 	[string]$Prova = "",
 	[string]$Riserva = "Administrator@45.13.235.243",	# VPS con la copia di riserva (C:\Midian-Web\file), via SSH

@@ -5,7 +5,7 @@
 # Uso: powershell -ExecutionPolicy Bypass -File attendi-pubblicazione.ps1 [-Minuti 10]
 # Esce con 0 quando l'elenco online e' uguale a quello locale, con 1 se non lo diventa entro il tempo.
 param(
-	[string]$Locale = "C:\Midian All\Midian-Website\aggiornamenti\manifest.json",
+	[string]$Locale = "C:\Midian All\5 Sviluppo\Midian-Website\aggiornamenti\manifest.json",
 	[string]$Online = "https://midianuo.github.io/Midian-Website/aggiornamenti/manifest.json",
 	[int]$Minuti = 10
 )

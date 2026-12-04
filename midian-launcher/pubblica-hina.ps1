@@ -9,12 +9,12 @@
 #  -SoloLocale: prepara $Uscita senza caricare (per provare il launcher con --indirizzo http://127.0.0.1:porta/).
 param(
 	[string]$Client = "C:\Users\paolo\OneDrive\Desktop\Midian-ClientUo",
-	[string]$Launcher = "C:\Midian All\Midian-ClassicUO\midian-launcher",
-	[string]$Exe = "C:\Midian All\hina-strumenti\launcher",				# dotnet publish midian-launcher-exe -c Release -r win-x64 -o qui
-	[string]$Builder = "C:\Midian All\hina-strumenti\builder\Hina.Builder.exe",
-	[string]$Uscita = "C:\Midian All\hina-strumenti\uscita",
-	[string]$Prep = "C:\Midian All\hina-strumenti\preparazione",
-	[string]$Chiave = "C:\Midian All\chiavi\midian-hina.key.b64",
+	[string]$Launcher = "C:\Midian All\5 Sviluppo\Midian-ClassicUO\midian-launcher",
+	[string]$Exe = "C:\Midian All\3 Launcher\hina-strumenti\launcher",				# dotnet publish midian-launcher-exe -c Release -r win-x64 -o qui
+	[string]$Builder = "C:\Midian All\3 Launcher\hina-strumenti\builder\Hina.Builder.exe",
+	[string]$Uscita = "C:\Midian All\3 Launcher\hina-strumenti\uscita",
+	[string]$Prep = "C:\Midian All\3 Launcher\hina-strumenti\preparazione",
+	[string]$Chiave = "C:\Midian All\3 Launcher\chiavi\midian-hina.key.b64",
 	[string]$Base = "http://45.13.235.243/hina/",
 	[string]$Vps = "Administrator@45.13.235.243",
 	[switch]$SoloLocale
